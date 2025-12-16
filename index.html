@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aramark Environmental Impact Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="dashboard-container">
+        <header>
+            <div class="logo">ARAMARK <span class="highlight">IMPACT</span></div>
+            <h1>2025년 아라마크코리아의 AI 푸드스캐너 운영 성과</h1>
+        </header>
+
+        <!-- Total Impact Section -->
+        <section class="summary-section" id="total-impact">
+            <!-- Injected by JS -->
+        </section>
+
+        <!-- Main Content Split -->
+        <div class="content-wrapper">
+            <!-- Left Sidebar: Branch List -->
+            <aside class="branch-sidebar" id="branch-list">
+                <!-- Injected by JS -->
+            </aside>
+
+            <!-- Right: Area Chart -->
+            <section class="chart-wrapper">
+                <h3>온실가스 저감량 추이 (누적)</h3>
+                <div class="chart-container">
+                    <canvas id="trendChart"></canvas>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
